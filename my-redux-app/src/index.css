@@ -1,0 +1,16 @@
+:root { font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif; }
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { margin: 0; background: #0b0d12; color: #e3e7ee; }
+.container { max-width: 900px; margin: 2rem auto; padding: 1rem; }
+h1, h2, h3 { margin: .5rem 0 1rem; }
+.card { background: #101521; border: 1px solid #1b2333; border-radius: 14px; padding: 1rem; margin: 0.75rem 0; }
+.row { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; }
+input, button { font-size: 1rem; padding: .6rem .8rem; border-radius: 10px; border: 1px solid #2b3347; background:#0e1420; color:#e3e7ee; }
+button { cursor: pointer; }
+button.primary { background: #1246ff; border-color:#1246ff; }
+.status { font-size: .95rem; opacity:.85; }
+ul { padding-left: 1.25rem; }
+small.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono","Courier New", monospace; opacity:.8; }
+a { color: #8fb3ff; }
+.badge { display:inline-block; padding:.15rem .5rem; border-radius:999px; border:1px solid #2b3347; font-size:.8rem; }
